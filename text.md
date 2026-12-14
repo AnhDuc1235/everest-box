@@ -1,0 +1,6 @@
+**MỤC TIÊU: build app (dành cho android) cho phép stream màn hình điện thoại android để sử dụng những ứng dụng bên ngoài thứ 3 hoặc trong điện thoại trên màn hình ô tô thông qua dây hoặc bluetooth**
+
+- Xe bạn tôi có màn hình khoảng 12 inch, muốn sử dụng app của điện thoại android (kết nối qua dây hoặc bluetooth) trên ô tô (Các app như: youtube, call, fpt, tiktok...etc). Vậy tôi muốn làm 1 app stream điện thoại vào màn hình xe, để sử dụng các app của điện thoại trên màn hình xe ô tô. Sau đó ta cần test ứng dụng thông qua 1 bản apk hoặc bạn đề xuất cách test 1 cách đơn giản nhất (lưu ý tôi có thể test được trên điện thoại thông qua việc cài apk trên máy).
+
+
+- Lưu ý code: chọn stack công nghệ tối ưu nhất, các file folder xếp gọn, sử dụng các luồng tối ưu để code, có responsive cho từng loại màn hình ô tô. tương tác mượt mà, sử dụng mẫu widget hoặc các box bo góc, và các hiệu ứng tương tác như của ios, làm cho nó hiện đại, đúng màu xanh của everest với thiết kế giao diện hợp lý, dễ sử dụng.

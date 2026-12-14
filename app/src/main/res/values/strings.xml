@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Everest Box</string>
+    <string name="accessibility_label">Everest Box – Điều khiển từ màn hình xe</string>
+    <string name="accessibility_desc">Cho phép Everest Box chuyển thao tác chạm/vuốt từ màn hình ô tô lên điện thoại, mở chia đôi màn hình và tự động nhập từ khóa tìm kiếm trong app khi bạn ra lệnh bằng giọng nói.</string>
+    <string name="media_listener_label">Everest Box – Hiển thị nhạc đang phát</string>
+    <string name="notif_channel">Đang stream lên xe</string>
+    <string name="notif_title">Everest Box đang chiếu màn hình</string>
+    <string name="notif_text">Mở Everest Box trên màn hình xe để sử dụng.</string>
+    <string name="notif_stop">Dừng</string>
+</resources>
